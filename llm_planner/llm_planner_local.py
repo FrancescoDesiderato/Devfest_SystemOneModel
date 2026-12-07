@@ -194,7 +194,7 @@ def run_demo(router, text, routes, threshold=0.8, force_llm=False):
 if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser()
-    parser.add_argument("--data-dir", default=str(Path(__file__).resolve().parent))
+    parser.add_argument("--data-dir", default=str(Path(__file__).resolve().parent.parent))
     parser.add_argument("--threshold", type=float, default=0.8)
     parser.add_argument("--index", type=int, default=1)
     parser.add_argument("--force-llm", action="store_true")

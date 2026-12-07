@@ -57,7 +57,7 @@ with st.sidebar:
     st.header("Dati e configurazione")
     source = st.radio("Sorgente", ["File locali", "Carica file"])
     if source == "File locali":
-        folder = st.text_input("Cartella dei dati", str(Path(__file__).resolve().parent / "llm_planner"))
+        folder = st.text_input("Cartella dei dati", str(Path(__file__).resolve().parent))
         root = Path(folder).expanduser()
         jsons = sorted(root.glob("*.json")) if root.is_dir() else []
         txts = sorted(root.glob("*.txt")) if root.is_dir() else []
